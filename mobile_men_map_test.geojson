@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOBILE MEN – Beneficiaries Map Test</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    #map-container { width: 100%; height: 100vh; }
+    h1 { position: absolute; top: 12px; left: 60px; z-index: 1000;
+         font-size: 14px; background: white; padding: 6px 10px;
+         border-left: 4px solid #36748C; margin: 0; }
+  </style>
+</head>
+<body>
+
+<h1>MOBILE MEN – Beneficiary organisations</h1>
+
+<div id="map-container">
+  <script type="application/json">
+  {
+    "service": "map",
+    "version": "3.0",
+    "map": {
+      "zoom": 2,
+      "center": [20, 20]
+    },
+    "layers": {
+      "markers": [
+        {
+          "data": {
+            "type": "FeatureCollection",
+            "features": [
+              {
+                "type": "Feature",
+                "geometry": { "type": "Point", "coordinates": [-0.1160, 51.5119] },
+                "properties": {
+                  "name": "King's College London",
+                  "country": "United Kingdom",
+                  "role": "Coordinator",
+                  "project": "MOBILE MEN"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": { "type": "Point", "coordinates": [-0.1313, 51.5207] },
+                "properties": {
+                  "name": "London School of Hygiene & Tropical Medicine",
+                  "country": "United Kingdom",
+                  "role": "Beneficiary",
+                  "project": "MOBILE MEN"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": { "type": "Point", "coordinates": [-0.1340, 51.5246] },
+                "properties": {
+                  "name": "University College London",
+                  "country": "United Kingdom",
+                  "role": "Beneficiary",
+                  "project": "MOBILE MEN"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": { "type": "Point", "coordinates": [18.4241, -33.9249] },
+                "properties": {
+                  "name": "Desmond Tutu Health Foundation",
+                  "country": "South Africa",
+                  "role": "Beneficiary",
+                  "project": "MOBILE MEN"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": { "type": "Point", "coordinates": [32.0000, -28.5000] },
+                "properties": {
+                  "name": "Africa Health Research Institute",
+                  "country": "South Africa",
+                  "role": "Beneficiary",
+                  "project": "MOBILE MEN"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": { "type": "Point", "coordinates": [32.5899, 0.3476] },
+                "properties": {
+                  "name": "MRC/UVRI and LSHTM Uganda Research Unit",
+                  "country": "Uganda",
+                  "role": "Beneficiary",
+                  "project": "MOBILE MEN"
+                }
+              }
+            ]
+          },
+          "options": {
+            "color": "#36748C",
+            "cluster": { "radius": 40 },
+            "events": {
+              "tooltip": "<b>{name}</b><br>{country}<br><i>{role}</i><br>Project: {project}"
+            }
+          }
+        }
+      ]
+    }
+  }
+  </script>
+</div>
+
+<script src="https://europa.eu/webtools/load.js" defer></script>
+
+</body>
+</html>
