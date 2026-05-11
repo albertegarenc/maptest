@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1160, 51.5119] },
+      "properties": {
+        "name": "King's College London",
+        "country": "United Kingdom",
+        "role": "Coordinator",
+        "project": "MOBILE MEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1313, 51.5207] },
+      "properties": {
+        "name": "London School of Hygiene & Tropical Medicine",
+        "country": "United Kingdom",
+        "role": "Beneficiary",
+        "project": "MOBILE MEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1340, 51.5246] },
+      "properties": {
+        "name": "University College London",
+        "country": "United Kingdom",
+        "role": "Beneficiary",
+        "project": "MOBILE MEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [18.4241, -33.9249] },
+      "properties": {
+        "name": "Desmond Tutu Health Foundation",
+        "country": "South Africa",
+        "role": "Beneficiary",
+        "project": "MOBILE MEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.0000, -28.5000] },
+      "properties": {
+        "name": "Africa Health Research Institute",
+        "country": "South Africa",
+        "role": "Beneficiary",
+        "project": "MOBILE MEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.5899, 0.3476] },
+      "properties": {
+        "name": "MRC/UVRI and LSHTM Uganda Research Unit",
+        "country": "Uganda",
+        "role": "Beneficiary",
+        "project": "MOBILE MEN"
+      }
+    }
+  ]
+}
